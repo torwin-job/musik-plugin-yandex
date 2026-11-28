@@ -1,0 +1,1 @@
+Снимок кода из PR #37 musik (`player/cmd/yandex-plugin`, `player/internal/yandex`, `player/plugins/yandex`) до выноса в этот репозиторий. Файлы с суффиксом `.go.txt`, чтобы `go test ./...` их не трогал. Рабочий код — в `cmd/` и `internal/`.

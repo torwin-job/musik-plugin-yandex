@@ -1,0 +1,4 @@
+/yandex-plugin
+*.exe
+token
+.DS_Store
